@@ -1,0 +1,43 @@
+{
+  "modele": "Forêt aléatoire",
+  "variables": [
+    "Area",
+    "Beds",
+    "Baths",
+    "Type",
+    "Ville",
+    "Zip"
+  ],
+  "n_annonces": 2729,
+  "validation_croisee": [
+    {
+      "modèle": "Forêt aléatoire",
+      "MAE_log_moyenne": 0.271,
+      "écart-type": 0.0157
+    },
+    {
+      "modèle": "Régression linéaire",
+      "MAE_log_moyenne": 0.2914,
+      "écart-type": 0.0052
+    },
+    {
+      "modèle": "Baseline (médiane)",
+      "MAE_log_moyenne": 0.5836,
+      "écart-type": 0.0156
+    }
+  ],
+  "test": [
+    {
+      "modèle": "Baseline (médiane)",
+      "MAE ($)": 934901.1264,
+      "MAPE (%)": 76.5724,
+      "R² (log)": -0.0047
+    },
+    {
+      "modèle": "Forêt aléatoire",
+      "MAE ($)": 444167.9599,
+      "MAPE (%)": 29.2719,
+      "R² (log)": 0.7606
+    }
+  ]
+}
